@@ -1,4 +1,5 @@
 class NewsModel {
+  ///////jjjjjj
   List<Articles> articles;
   NewsModel({required this.articles});
 
