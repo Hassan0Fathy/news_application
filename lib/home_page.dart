@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:news_application/news_details.dart';
 import 'package:news_application/providers/news_provider.dart';
 import 'package:provider/provider.dart';
-
+////kgrrjal;d
 class HomePage extends StatelessWidget {
   String category;
   HomePage({super.key, required this.category});
